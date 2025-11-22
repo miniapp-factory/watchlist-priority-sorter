@@ -1,0 +1,60 @@
+
+# 2025-11-22 08:51:19.106766
++Code the following app
++```
++Title: Watchlist Priority Sorter
++
++Description:
++Create a simple app where users can add tokens to a watchlist and assign each token a priority level. The app should work fully offline and must not use the internet or external APIs. All data is entered manually by the user.
++
++Functionality:
++ • Display two input fields:
++ 1. “Token Name”
++ 2. “Priority Level” (example: High, Medium, Low, or a number like 1–5)
++ • Add a button labeled “Add to Watchlist” that adds the token and its assigned priority to a visible list.
++ • The list should automatically sort items by priority (highest priority first).
++ • If priorities are text-based (High/Medium/Low), sort them in this order.
++ • If numeric, sort in ascending order (1 = highest priority).
++ • Show the sorted list in a section titled “Your Sorted Watchlist”.
++ • Each entry should have a “Delete” button to remove that token individually.
++ • Add a “Clear All” button that removes the entire watchlist.
++ • If either field is empty, show an error message:
++“Please enter both the token name and priority.”
++
++UI Requirements:
++ • Use only simple interface elements: text fields, buttons, labels, and a sortable list.
++ • Keep the layout clean and easy to use.
++ • All interactions must happen locally and update instantly.
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-22 08:51:19.107541
++Code the following app
++```
++Title: Watchlist Priority Sorter
++
++Description:
++Create a simple app where users can add tokens to a watchlist and assign each token a priority level. The app should work fully offline and must not use the internet or external APIs. All data is entered manually by the user.
++
++Functionality:
++ • Display two input fields:
++ 1. “Token Name”
++ 2. “Priority Level” (example: High, Medium, Low, or a number like 1–5)
++ • Add a button labeled “Add to Watchlist” that adds the token and its assigned priority to a visible list.
++ • The list should automatically sort items by priority (highest priority first).
++ • If priorities are text-based (High/Medium/Low), sort them in this order.
++ • If numeric, sort in ascending order (1 = highest priority).
++ • Show the sorted list in a section titled “Your Sorted Watchlist”.
++ • Each entry should have a “Delete” button to remove that token individually.
++ • Add a “Clear All” button that removes the entire watchlist.
++ • If either field is empty, show an error message:
++“Please enter both the token name and priority.”
++
++UI Requirements:
++ • Use only simple interface elements: text fields, buttons, labels, and a sortable list.
++ • Keep the layout clean and easy to use.
++ • All interactions must happen locally and update instantly.
++```
++
++Generate an app logo and update the app metadata title and description.
